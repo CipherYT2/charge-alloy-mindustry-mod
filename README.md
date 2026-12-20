@@ -49,3 +49,7 @@ Only use `implementation` if you want to package another Java library *with your
 --- 
 
 *[1]* *On Linux/Mac it's `./gradlew`, but if you're using Linux I assume you know how to run executables properly anyway.* 
+
+
+# Credits
+This mod was made using textures from Mindustry's official Github.
