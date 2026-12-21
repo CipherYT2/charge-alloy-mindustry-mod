@@ -13,7 +13,7 @@ A Java content mod for **Mindustry (v8 / Build 160.3+)** introducing **Charged A
 * **Rapid (`3×3` Turret):** Fires high-velocity Charged Alloy bolts (`160 damage`) that arc lightning (`30 damage`) across nearby targets.
 
 ### Unit
-* **Charged Bomber:** Fast airborne suicide-bomber constructed in the **Air Factory** (`35 Silicon` + `15 Charged Alloy`). Detonates on impact or death (`450 splash damage` + `6 lightning arcs`).
+* **Charged Bomber:** Fast airborne suicide-bomber constructed in the **Air Factory**. Detonates on impact or death (`1400 splash damage` + `10 lightning arcs`).
 
 ## Installation
 
